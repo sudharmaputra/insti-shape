@@ -1,0 +1,47 @@
+Buatkan sebuah halaman web food recommendation system dengan spesifikasi berikut:
+
+## Fitur Utama:
+
+1. **Form Input Pengguna** (bagian kiri):
+
+    - Checkbox: "Apakah kamu ingin menggunakan data yang terkini yang disimpan di akun?"
+    - Gender selection: Laki-Laki / Perempuan radio buttons
+    - Input Usia (number input)
+    - Input Berat Badan (number input)
+    - Dropdown Aktifitas Harian dengan opsi tersembunyi (password-style display)
+    - Date picker untuk Tinggi Badan
+    - Tombol "Hitung" (hijau)
+
+2. **Panel Hasil** (bagian kanan):
+
+    - Box hijau dengan judul "Hasil Perhitungan Rekomendasi"
+    - Tampilkan Body Mass Index (BMI)
+    - Tampilkan Kalori Harian yang disarankan (kkal)
+
+3. **Rekomendasi Makanan** (bagian bawah):
+   Tiga kategori makanan:
+
+    **Makan Pagi:**
+
+    - Nasi Goreng: 168 kkal/100 gram, Protein 6,3g, Lemak 6,23g, Karbohidrat 21,06g
+    - Mie Telur: 168 kkal/100 gram, Protein 6,3g, Lemak 6,23g, Karbohidrat 21,06g
+
+    **Makan Siang:**
+
+    - Nasi Goreng: 168kkal/100 gram, Protein 6,3g, Lemak 6,23g, Karbohidrat 21,06g
+    - Mie Telur: 168 kkal/100 gram, Protein 4,54g, Lemak 2,07g, Karbohidrat 21,06g
+
+    **Makan Malam:**
+
+    - Nasi Goreng: 168kkal/100 gram, Protein 6,3g, Lemak 6,23g, Karbohidrat 21,06g
+
+4. **Styling:**
+   -seperti yang aku suruh kamu ingat.
+
+5. **Fungsionalitas:**
+    - Hitung BMI dari berat dan tinggi badan
+    - Hitung kalori harian berdasarkan usia, berat, tinggi, gender, dan aktivitas
+    - Toggle untuk menyukai rekomendasi
+    - Placeholder text "Berat badan" dan "25 January 2025" untuk input fields
+
+Gunakan React dengan Tailwind CSS untuk styling. Buat komponen yang modular dan reusable. Tambahkan state management untuk form inputs dan hasil perhitungan.

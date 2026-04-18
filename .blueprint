@@ -1,0 +1,23 @@
+created:
+    - database/factories/UkurFactory.php
+    - database/factories/KategoriFactory.php
+    - database/factories/FavoriteFactory.php
+    - database/factories/MakananFactory.php
+    - database/factories/BlogFactory.php
+    - database/migrations/2025_10_17_064636_create_ukurs_table.php
+    - database/migrations/2025_10_17_064637_create_kategoris_table.php
+    - database/migrations/2025_10_17_064638_create_favorites_table.php
+    - database/migrations/2025_10_17_064639_create_makanans_table.php
+    - database/migrations/2025_10_17_064640_create_blogs_table.php
+    - app/Models/Ukur.php
+    - app/Models/Kategori.php
+    - app/Models/Favorite.php
+    - app/Models/Makanan.php
+    - app/Models/Blog.php
+models:
+    User: { name: string, email: string, email_verified_at: 'datetime nullable', password: string, remember_token: 'string nullable', two_factor_secret: 'text nullable', two_factor_recovery_codes: 'text nullable', two_factor_confirmed_at: 'datetime nullable' }
+    Ukur: { user_id: foreign, kategori_id: foreign, bmi: 'string nullable', tinggi: 'string nullable', berat: 'string nullable', tensi_sv: 'string nullable', tensi_di: 'string nullable' }
+    Kategori: { name: string, tips: text }
+    Favorite: { user_id: foreign, makanan_id: foreign }
+    Makanan: { nama: string, kalori: 'string nullable', protein: 'string nullable', lemak: 'string nullable', karbohidrat: 'string nullable' }
+    Blog: { user_id: foreign, title: string, desc: 'text nullable' }

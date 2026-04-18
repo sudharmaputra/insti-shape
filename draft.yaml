@@ -1,0 +1,32 @@
+models:
+  Ukur:
+    user_id: foreign
+    kategori_id: foreign
+    bmi: string nullable
+    tinggi: string nullable
+    berat: string nullable
+    tensi_sv: string nullable
+    tensi_di: string nullable
+
+  Kategori:
+    name: string
+    tips: text
+
+  Favorite:
+    user_id: foreign
+    makanan_id: foreign
+
+  Makanan:
+    nama: string
+    kalori: string nullable
+    protein: string nullable
+    lemak: string nullable
+    karbohidrat: string nullable
+
+  Blog:
+    user_id: foreign
+    title: string
+    desc: text nullable
+
+controllers:
+  # ...
